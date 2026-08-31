@@ -1,6 +1,13 @@
 # Akshit Kumar
 
-`Georgia Tech` · `Computer Science` · `systems` · `AI` · `trading` · `full-stack`
+## Georgia Institute of Technology
+
+### Computer Science + FinTech
+
+`systems` · `AI/ML` · `trading` · `full-stack`
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-akumar467-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/akumar467)
+[![Email](https://img.shields.io/badge/Email-akshit.kumar0407%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:akshit.kumar0407@gmail.com)
 
 ---
 
@@ -13,8 +20,6 @@
 ![C++](https://img.shields.io/badge/C++-111827?style=for-the-badge&logo=cplusplus&logoColor=00599C)
 ![C](https://img.shields.io/badge/C-111827?style=for-the-badge&logo=c&logoColor=A8B9CC)
 ![SQL](https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![HTML5](https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6)
 
 ### Tools
 
@@ -32,7 +37,3 @@
 ### Work
 
 `market data` · `automation` · `ML/NLP` · `web apps` · `games` · `developer tools`
-
-### Links
-
-[![GitHub](https://img.shields.io/badge/GitHub-akshitk26-111827?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/akshitk26)
