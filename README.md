@@ -41,10 +41,3 @@
 ### Work
 
 `market data` · `automation` · `ML/NLP` · `web apps` · `games` · `developer tools`
-
-### GitHub
-
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=akshitk26&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshitk26&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
