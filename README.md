@@ -1,23 +1,17 @@
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Georgia_Tech_logo_2021.svg" width="160" alt="Georgia Tech" />
-</p>
+# Akshit Kumar
 
-<h1 align="center">Akshit Kumar</h1>
-<h1 align="center">Georgia Tech</h1>
-<h2 align="center">Computer Science</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Georgia_Tech_logo_2021.svg" width="96" alt="Georgia Tech" />
 
-<p align="center">
-  <code>systems</code> · <code>AI/ML</code> · <code>trading</code> · <code>full-stack</code> · <code>data</code>
-</p>
+## Georgia Tech · Computer Science
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/akumar467">
-    <img src="https://img.shields.io/badge/LinkedIn-akumar467-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-  </a>
-  <a href="mailto:akshit.kumar0407@gmail.com">
-    <img src="https://img.shields.io/badge/Email-akshit.kumar0407%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
-</p>
+`systems` · `AI/ML` · `trading` · `full-stack`
+
+<a href="https://www.linkedin.com/in/akumar467">
+  <img src="https://img.shields.io/badge/LinkedIn-akumar467-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+</a>
+<a href="mailto:akshit.kumar0407@gmail.com">
+  <img src="https://img.shields.io/badge/Email-akshit.kumar0407%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+</a>
 
 ---
 
@@ -43,14 +37,6 @@
 ![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032)
 ![Vercel](https://img.shields.io/badge/Vercel-111827?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-111827?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-
-### Data / ML
-
-![Pandas](https://img.shields.io/badge/Pandas-111827?style=for-the-badge&logo=pandas&logoColor=150458)
-![NumPy](https://img.shields.io/badge/NumPy-111827?style=for-the-badge&logo=numpy&logoColor=013243)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![PyTorch](https://img.shields.io/badge/PyTorch-111827?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![OpenAI](https://img.shields.io/badge/OpenAI-111827?style=for-the-badge&logo=openai&logoColor=FFFFFF)
 
 ### Work
 
